@@ -14,15 +14,17 @@ Radioactive decay is a stochastic process in which unstable nuclei decay randoml
 
 The analytical solution is
 
-\[
-N(t)=N_0e^{-\lambda t}
-\]
+The analytical solution is
+
+$$
+N(t) = N_0 e^{-\lambda t}
+$$
 
 where
 
-- \(N_0\) = Initial number of particles
-- \(\lambda\) = Decay constant
-- \(N(t)\) = Remaining particles after time \(t\)
+- $N_0$ = Initial number of particles
+- $\lambda$ = Decay constant
+- $N(t)$ = Remaining particles after time $t$
 
 The Monte Carlo simulation approximates this process by generating random numbers for every particle at each time step.
 
