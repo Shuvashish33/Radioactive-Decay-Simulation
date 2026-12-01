@@ -45,6 +45,7 @@ The Monte Carlo simulation approximates this process by generating random number
 - Python
 - NumPy
 - Matplotlib
+- Pandas
 
 ---
 
@@ -54,6 +55,7 @@ The program produces a graph comparing
 
 - Monte Carlo simulation
 - Analytical exponential decay
+- Mandeley' experimental data
 
 ---
 
@@ -62,6 +64,7 @@ The program produces a graph comparing
 - `decay.py` — Python source code
 - `decay.png` — Simulation result
 - `Explanation.pdf` — Step-by-step explanation of the project
+- `Radioactive decay (Final Simulation).pdf`  - Final simulation
 - `README.md`
 
 ---
@@ -73,13 +76,12 @@ The program produces a graph comparing
 - Random number generation
 - Scientific plotting with Matplotlib
 - Comparison between numerical simulation and analytical solutions
-  
+- how to read and plot csv file data using Pandas and Matplotlib
 ---
 
 ## Possible Future Improvements
 
 - Variable decay constants
-- Half-life calculation
 - Multiple radioactive isotopes
 - Radioactive decay chains
 - Statistical analysis of repeated simulations
