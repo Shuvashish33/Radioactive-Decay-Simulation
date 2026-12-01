@@ -76,7 +76,7 @@ The program produces a graph comparing
 - Random number generation
 - Scientific plotting with Matplotlib
 - Comparison between numerical simulation and analytical solutions
-- how to read and plot csv file data using Pandas and Matplotlib
+- How to read and plot csv file data using Pandas and Matplotlib
 ---
 
 ## Possible Future Improvements
